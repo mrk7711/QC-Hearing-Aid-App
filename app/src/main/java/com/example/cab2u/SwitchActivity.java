@@ -18,7 +18,7 @@ import org.json.JSONException;
 import org.json.JSONObject;
 
 public class SwitchActivity extends AppCompatActivity {
-    private Button b1,b2,b3;
+    private Button b1,b2,b3,b4,b5;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -26,6 +26,8 @@ public class SwitchActivity extends AppCompatActivity {
         b1 = findViewById(R.id.button1);
         b2 = findViewById(R.id.button2);
         b3 = findViewById(R.id.button3);
+        b4 = findViewById(R.id.button4);
+        b5 = findViewById(R.id.button5);
 
         b1.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -45,6 +47,20 @@ public class SwitchActivity extends AppCompatActivity {
             @Override
             public void onClick(View view) {
                 Intent intent = new Intent(SwitchActivity.this, MainActivity_DR.class);
+                startActivity(intent);
+            }
+        });
+        b4.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(SwitchActivity.this, MainActivity_DBS.class);
+                startActivity(intent);
+            }
+        });
+        b5.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(SwitchActivity.this, MainActivity_DRS.class);
                 startActivity(intent);
             }
         });

@@ -67,7 +67,8 @@ public class AddActivity extends AppCompatActivity {
     }
     private void sendNumbersToServer(String serial, String max_ospl90, String hfa_ospl90, String fog, String ein, String current,
                                      String thd500, String thd800, String thd1600, String f1, String f2, String temp,String humidity,
-                                     String producer, String qc_operator) {
+                                     String producer, String qc_operator)
+    {
         String url = "https://mohammadreza-karimi.ir/api/insert_numbers.php";
         RequestQueue queue = Volley.newRequestQueue(this);
         JSONObject jsonBody = new JSONObject();
@@ -87,6 +88,7 @@ public class AddActivity extends AppCompatActivity {
             jsonBody.put("humidity", humidity);
             jsonBody.put("producer", producer);
             jsonBody.put("qc_operator", qc_operator);
+            Log.d("JSON_TEST", jsonBody.toString());
         } catch (JSONException e) {
             e.printStackTrace();
             return;
@@ -98,10 +100,25 @@ public class AddActivity extends AppCompatActivity {
                     Toast.makeText(this, "داده ها ثبت شدند", Toast.LENGTH_SHORT).show();
                 },
                 error -> {
-                    error.printStackTrace();
-                    Toast.makeText(this, "Error: " + error.toString(), Toast.LENGTH_SHORT).show();
-                });
+                    Log.e("VOLLEY", "Error = " + error);
 
+                    if (error.networkResponse != null) {
+
+                        Log.e("VOLLEY",
+                                "Status = " + error.networkResponse.statusCode);
+
+                        try {
+
+                            String response =
+                                    new String(error.networkResponse.data, "UTF-8");
+
+                            Log.e("VOLLEY", "Body = " + response);
+
+                        } catch (Exception e) {
+                            e.printStackTrace();
+                        }
+                    }
+                });
         queue.add(request);
     }
 }

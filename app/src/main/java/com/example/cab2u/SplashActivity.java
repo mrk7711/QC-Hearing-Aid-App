@@ -15,7 +15,7 @@ public class SplashActivity extends AppCompatActivity {
             @Override
             public void run() {
 
-                SplashActivity.this.startActivity(new Intent(SplashActivity.this,SwitchActivity.class));
+                SplashActivity.this.startActivity(new Intent(SplashActivity.this,DashboardActivity.class));
                 SplashActivity.this.finish();
             }
         },3000);

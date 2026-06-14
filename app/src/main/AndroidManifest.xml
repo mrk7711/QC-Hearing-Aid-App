@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
+
     <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -13,20 +15,53 @@
         android:theme="@style/AppTheme"
         tools:targetApi="31">
         <activity
-            android:name=".SelectionActivity_DR"
-            android:label="Details"
-            android:parentActivityName=".MainActivity_DR"
+            android:name=".DashboardActivity"
             android:exported="false" />
+        <activity
+            android:name=".SearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CustomAdapter_DBS"
+            android:exported="false" />
+        <activity
+            android:name=".UpdateActivity_DRS"
+            android:exported="false" />
+        <activity
+            android:name=".UpdateActivity_DBS"
+            android:exported="false" />
+        <activity
+            android:name=".SelectionActivity_DRS"
+            android:exported="false" />
+        <activity
+            android:name=".SelectionActivity_DBS"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_DRS"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_DBS"
+            android:exported="false" />
+        <activity
+            android:name=".AddActivity_DRS"
+            android:exported="false" />
+        <activity
+            android:name=".AddActivity_DBS"
+            android:exported="false" />
+        <activity
+            android:name=".SelectionActivity_DR"
+            android:exported="false"
+            android:label="Details"
+            android:parentActivityName=".MainActivity_DR" />
         <activity
             android:name=".SelectionActivity_DB"
+            android:exported="false"
             android:label="Details"
-            android:parentActivityName=".MainActivity_DB"
-            android:exported="false" />
+            android:parentActivityName=".MainActivity_DB" />
         <activity
             android:name=".SelectionActivity"
+            android:exported="false"
             android:label="Details"
-            android:parentActivityName=".MainActivity"
-            android:exported="false" />
+            android:parentActivityName=".MainActivity" />
         <activity
             android:name=".UpdateActivity_DR"
             android:exported="false"

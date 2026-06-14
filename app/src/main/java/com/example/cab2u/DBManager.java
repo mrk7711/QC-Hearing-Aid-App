@@ -26,7 +26,8 @@ public class DBManager extends SQLiteOpenHelper {
     private static final String COLUMN_PAGES6 = "THD800";
     private static final String COLUMN_PAGES7 = "THD1600";
 
-    public DBManager(@Nullable Context context) {
+    public DBManager(@Nullable Context context)
+    {
         super(context, DATABASE_NAME, null, DATABASE_VERSION);
         this.context = context;
     }

@@ -210,14 +210,12 @@ public class MainActivity extends AppCompatActivity {
     }
     private void deleteAllNumbersFromServer() {
         String url = "https://mohammadreza-karimi.ir/api/delete_all_numbers_ab1.php"; // آدرس فایل PHP
-
-        // اگر خواستی بعداً توکن امنیتی اضافه کنی می‌تونی تو این jsonBody بذاری
         JSONObject jsonBody = new JSONObject();
 
         JsonObjectRequest request = new JsonObjectRequest(
                 Request.Method.POST,
                 url,
-                jsonBody,  // می‌تونه خالی باشه ولی حتماً JSON باشه چون سرور انتظارش رو داره
+                jsonBody,
                 response -> {
                     try {
                         String status = response.getString("status");

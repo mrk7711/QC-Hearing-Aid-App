@@ -16,7 +16,7 @@
         <Button
             android:id="@+id/button1"
             android:layout_width="match_parent"
-            android:layout_height="70dp"
+            android:layout_height="50dp"
             android:layout_marginLeft="50dp"
             android:backgroundTint="#799EFF"
             android:layout_marginRight="50dp"
@@ -27,9 +27,9 @@
         <Button
             android:id="@+id/button2"
             android:layout_width="match_parent"
-            android:layout_height="70dp"
+            android:layout_height="50dp"
             android:layout_marginLeft="50dp"
-            android:layout_marginTop="100dp"
+            android:layout_marginTop="10dp"
             android:layout_marginRight="50dp"
             android:text="DB1"
             android:backgroundTint="#799EFF"
@@ -39,27 +39,62 @@
         <Button
             android:id="@+id/button3"
             android:layout_width="match_parent"
-            android:layout_height="70dp"
+            android:layout_height="50dp"
             android:layout_marginLeft="50dp"
-            android:layout_marginTop="100dp"
+            android:layout_marginTop="10dp"
             android:layout_marginRight="50dp"
             android:text="DR1"
             android:backgroundTint="#799EFF"
             android:textAllCaps="false"
             android:textSize="20sp" />
-
         <Button
             android:id="@+id/button4"
             android:layout_width="match_parent"
-            android:layout_height="70dp"
+            android:layout_height="50dp"
             android:layout_marginLeft="50dp"
-            android:layout_marginTop="100dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="50dp"
+            android:text="DB1-S"
+            android:backgroundTint="#799EFF"
+            android:textAllCaps="false"
+            android:textSize="20sp" />
+        <Button
+            android:id="@+id/button5"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="50dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="50dp"
+            android:text="DR1-S"
+            android:backgroundTint="#799EFF"
+            android:textAllCaps="false"
+            android:textSize="20sp" />
+        <Button
+            android:id="@+id/button6"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="50dp"
+            android:layout_marginTop="10dp"
             android:layout_marginRight="50dp"
             android:text="DR2(Soon)"
             android:enabled="false"
             android:backgroundTint="#799EFF"
             android:textAllCaps="false"
             android:textSize="20sp" />
+        <Button
+            android:id="@+id/button7"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginLeft="50dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="50dp"
+            android:text="DR2-S(Soon)"
+            android:enabled="false"
+            android:backgroundTint="#799EFF"
+            android:textAllCaps="false"
+            android:textSize="20sp" />
+
+
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

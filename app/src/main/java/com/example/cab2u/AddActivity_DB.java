@@ -99,8 +99,25 @@ public class AddActivity_DB extends AppCompatActivity {
                     Toast.makeText(this, "داده ها ثبت شدند", Toast.LENGTH_SHORT).show();
                 },
                 error -> {
-                    error.printStackTrace();
-                    Toast.makeText(this, "Error: " + error.toString(), Toast.LENGTH_SHORT).show();
+                    Log.e("VOLLEY", "ERROR = " + error.toString());
+
+                    if (error.networkResponse != null) {
+
+                        Log.e("VOLLEY",
+                                "STATUS = " + error.networkResponse.statusCode);
+
+                        try {
+                            String body = new String(
+                                    error.networkResponse.data,
+                                    "UTF-8"
+                            );
+
+                            Log.e("VOLLEY", "BODY = " + body);
+
+                        } catch (Exception e) {
+                            e.printStackTrace();
+                        }
+                    }
                 });
 
         queue.add(request);

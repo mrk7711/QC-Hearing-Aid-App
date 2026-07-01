@@ -62,6 +62,42 @@
             android:text="QC Operator : -"
             android:textSize="22sp"/>
 
+        <EditText
+            android:id="@+id/buyer_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:hint="Buyer Name"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/date_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:hint="Exit Date"
+            android:inputType="text"/>
+
+        <Button
+            android:id="@+id/save_button"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:text="Save Sale"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:backgroundTint="#4CAF50"/>
+
+        <Button
+            android:id="@+id/export_button"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:text="Download CSV"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:backgroundTint="#FF9800"/>
+
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

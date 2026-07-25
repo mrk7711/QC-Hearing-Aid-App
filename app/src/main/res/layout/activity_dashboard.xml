@@ -21,6 +21,7 @@
         android:layout_width="match_parent"
         android:layout_height="60dp"
         android:text="Sales"
+        android:enabled="false"
         android:textSize="20sp"
         android:backgroundTint="#799EFF"
         android:textColor="#FFFFFF"

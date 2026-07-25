@@ -12,7 +12,15 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical">
-
+        <Button
+            android:id="@+id/group_button"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="15dp"
+            android:text="Group"
+            android:textAllCaps="false"
+            android:textSize="20sp"
+            android:backgroundTint="#799EFF"/>
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -32,6 +40,7 @@
                 android:layout_height="wrap_content"
                 android:textSize="20sp"
                 android:layout_marginRight="20dp"
+                android:visibility="invisible"
                 android:layout_weight="1"
                 android:text="مقدار مجاز:" />
         </LinearLayout>
@@ -95,6 +104,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
                         android:layout_marginRight="20dp"
+                        android:visibility="invisible"
                         android:textSize="20sp"
                         android:text="کمتر از 137" />
                 </LinearLayout>
@@ -125,6 +135,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
                         android:layout_marginRight="20dp"
+                        android:visibility="invisible"
                         android:textSize="20sp"
                         android:text="بین 123 تا 131" />
                 </LinearLayout>
@@ -154,6 +165,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
                         android:layout_marginRight="20dp"
+                        android:visibility="invisible"
                         android:textSize="20sp"
                         android:text="بین 58 تا 68" />
                 </LinearLayout>
@@ -184,6 +196,7 @@
                         android:layout_marginTop="16dp"
                         android:layout_marginRight="20dp"
                         android:textSize="20sp"
+                        android:visibility="invisible"
                         android:text="کمتر از 20" />
                 </LinearLayout>
 
@@ -213,6 +226,7 @@
                         android:layout_marginTop="16dp"
                         android:layout_marginRight="20dp"
                         android:textSize="20sp"
+                        android:visibility="invisible"
                         android:text="کمتر از 0.84" />
                 </LinearLayout>
 
@@ -242,6 +256,7 @@
                         android:layout_marginTop="16dp"
                         android:layout_marginRight="20dp"
                         android:textSize="20sp"
+                        android:visibility="invisible"
                         android:text="کمتر از 6درصد" />
                 </LinearLayout>
 
@@ -271,6 +286,7 @@
                         android:layout_marginTop="16dp"
                         android:layout_marginRight="20dp"
                         android:textSize="20sp"
+                        android:visibility="invisible"
                         android:text="کمتر از 5درصد" />
                 </LinearLayout>
 
@@ -300,6 +316,7 @@
                         android:layout_marginTop="16dp"
                         android:layout_marginRight="20dp"
                         android:textSize="20sp"
+                        android:visibility="invisible"
                         android:text="کمتر از 5درصد" />
                 </LinearLayout>
 

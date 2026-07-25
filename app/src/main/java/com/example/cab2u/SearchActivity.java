@@ -1,7 +1,8 @@
 package com.example.cab2u;
 
 import androidx.appcompat.app.AppCompatActivity;
-
+import android.app.DatePickerDialog;
+import java.util.Calendar;
 import android.content.ContentValues;
 import android.net.Uri;
 import android.os.Environment;
@@ -91,6 +92,42 @@ public class SearchActivity extends AppCompatActivity {
         export_button.setOnClickListener(v -> {
 
             exportCSV();
+        });
+
+        date_input.setOnClickListener(v -> {
+
+            Calendar calendar =
+                    Calendar.getInstance();
+
+            int year =
+                    calendar.get(Calendar.YEAR);
+
+            int month =
+                    calendar.get(Calendar.MONTH);
+
+            int day =
+                    calendar.get(Calendar.DAY_OF_MONTH);
+
+            DatePickerDialog datePickerDialog =
+                    new DatePickerDialog(
+                            SearchActivity.this,
+
+                            (view, selectedYear,
+                             selectedMonth,
+                             selectedDay) -> {
+
+                                String date =
+                                        selectedYear + "-" +
+                                                (selectedMonth + 1) + "-" +
+                                                selectedDay;
+                                date_input.setText(date);
+
+                            },
+                            year,
+                            month,
+                            day
+                    );
+            datePickerDialog.show();
         });
     }
 
@@ -249,7 +286,7 @@ public class SearchActivity extends AppCompatActivity {
     private void exportCSV() {
 
         String url =
-                "https://mohammadreza-karimi.ir/api/read_sales.php";
+                "https://mohammadreza-karimi.ir/api/read_sale.php";
 
         RequestQueue queue =
                 Volley.newRequestQueue(this);
@@ -385,9 +422,5 @@ public class SearchActivity extends AppCompatActivity {
 
         queue.add(request);
     }
-
-
-
-
 }
 

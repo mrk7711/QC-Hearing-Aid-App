@@ -89,7 +89,6 @@ public class Add_Grp_DRS  extends AppCompatActivity {
             e.printStackTrace();
             return;
         }
-
         JsonObjectRequest request = new JsonObjectRequest(Request.Method.POST, url, jsonBody,
                 response -> {
                     Log.d("SERVER", "Response: " + response.toString());

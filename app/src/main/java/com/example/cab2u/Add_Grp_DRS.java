@@ -116,4 +116,28 @@ public class Add_Grp_DRS  extends AppCompatActivity {
                 });
         queue.add(request);
     }
+    private void checkSerial()
+    {
+        String Serial= title_input.getText().toString().trim();
+        String prefix = Serial.substring(1,3);
+        String product = "";
+        switch(prefix )
+        {
+            case "118":
+                product="DB1";
+                break;
+            case "110":
+                product="DB1-S";
+                break;
+            case "218":
+                product="DR1";
+                break;
+            case "210":
+                product="DR1-S";
+                break;
+            default:
+                product="AB1";
+                return;
+        }
+    }
 }

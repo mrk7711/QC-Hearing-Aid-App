@@ -110,18 +110,18 @@ public class MainActivity_DBS extends AppCompatActivity {
             recreate();
         }
     }
-    public boolean onCreateOptionsMenu(Menu menu) {
-        MenuInflater inflater = getMenuInflater();
-        inflater.inflate(R.menu.my_menu, menu);
-        return super.onCreateOptionsMenu(menu);
-    }
-    @Override
-    public boolean onOptionsItemSelected(MenuItem item) {
-        if(item.getItemId() == R.id.delete_all){
-            confirmDialog();
-        }
-        return super.onOptionsItemSelected(item);
-    }
+//    public boolean onCreateOptionsMenu(Menu menu) {
+//        MenuInflater inflater = getMenuInflater();
+//        inflater.inflate(R.menu.my_menu, menu);
+//        return super.onCreateOptionsMenu(menu);
+//    }
+//    @Override
+//    public boolean onOptionsItemSelected(MenuItem item) {
+//        if(item.getItemId() == R.id.delete_all){
+//            confirmDialog();
+//        }
+//        return super.onOptionsItemSelected(item);
+//    }
     void storeDataInArrays(){
         Cursor cursor = myDB.readAllData2();
         if(cursor.getCount() == 0){
